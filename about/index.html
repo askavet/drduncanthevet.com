@@ -7,6 +7,8 @@
 <meta name="description" content="Emergency and critical care veterinarian. Founder of ASK A VET™, WOOPF™ and PURRZ™.">
 <link rel="canonical" href="https://drduncanthevet.com/about/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Dr Duncan the Vet"><meta property="og:title" content="Dr Duncan Houston | Emergency and critical care veterinarian"><meta property="og:description" content="Emergency and critical care veterinarian. Founder of ASK A VET™, WOOPF™ and PURRZ™."><meta property="og:url" content="https://drduncanthevet.com/about/"><meta property="og:image" content="https://drduncanthevet.com/about/img/share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Dr Duncan Houston with Bridie, Kiko and Gary"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dr Duncan Houston","jobTitle":"Emergency and critical care veterinarian","description":"Emergency and critical care veterinarian. Founder of ASK A VET™, WOOPF™ and PURRZ™.","url":"https://drduncanthevet.com/about/","image":"https://drduncanthevet.com/about/img/share.jpg","email":"mailto:drduncan@askavet.com","sameAs":["https://www.instagram.com/drduncanthevet/","https://www.tiktok.com/@drduncanthevet","https://www.youtube.com/@drduncanthevet"],"worksFor":[{"@type":"Organization","name":"ASK A VET™","url":"https://askavet.com"},{"@type":"Organization","name":"WOOPF™","url":"https://woopf.com"},{"@type":"Organization","name":"PURRZ™","url":"https://purrz.com"}]}</script>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" type="image/png" sizes="512x512" href="icon-512.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" as="image" href="img/duncan-and-animals@2x.webp">
 <script>document.documentElement.className = 'js';</script>
@@ -266,6 +268,71 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
 .fbar img{height:20px;width:auto;opacity:.8}.fbar .b-purrz img{height:24px}
 @media (max-width:720px){.ft{grid-template-columns:minmax(0,1fr);gap:28px}footer{padding:48px 24px 36px}}
 
+/* DH7 additions (draft): photo bands, free tools, articles, app, a cause, work with me */
+.photo{position:relative;overflow:hidden;background:var(--ground)}
+.photo img{width:100%;height:clamp(440px,84vh,860px);object-fit:cover}
+/* portrait photos: centred on the hero's lilac wash, the way the scroll scenes keep the picture in the centre */
+@media (min-width:721px){
+  .photo.tall{padding:8vh 24px;background:radial-gradient(120% 80% at 50% 50%,#fff 0%,var(--lilac-wash) 52%,var(--ground) 100%)}
+  .photo.tall img{width:auto;max-width:100%;height:min(84vh,880px);margin:0 auto;object-fit:cover;border-radius:28px;box-shadow:var(--shadow-lift)}
+}
+/* phones: wide photos crop to 4:5; portrait photos keep their own shape (the width and height attributes reserve the space before they load) */
+@media (max-width:720px){.photo:not(.tall) img{height:auto;aspect-ratio:4/5}.photo.tall img{height:auto}}
+.adds{padding:14vh 24px 0;max-width:1180px;margin:0 auto}
+.adds .sec-h{margin-bottom:6vh}
+.adds .lead{font-size:clamp(17px,1.6vw,21px);color:var(--body);text-align:center;max-width:680px;margin:-3vh auto 6vh;line-height:1.5;text-wrap:balance}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tool,.art{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);border-radius:var(--radius-card);box-shadow:var(--shadow-card);
+  transition:transform .25s var(--ease-io),box-shadow .25s var(--ease-io)}
+.tool:hover,.art:hover{transform:translateY(-2px);box-shadow:var(--shadow-card-hover)}
+.tool:focus-visible,.art:focus-visible,.stores a:focus-visible,.more a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.tool{background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--lilac-wash) 100%);border:1px solid var(--lilac-line);padding:32px 32px 28px;min-height:170px;justify-content:space-between}
+.tool h3{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.tool .dom{font-family:var(--font-display);font-size:14.5px;font-weight:600;color:var(--brand);overflow-wrap:anywhere}
+.tool .dom:after{content:" \2192"}
+.tool:hover .dom{color:var(--brand-deep);text-decoration:underline}
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.art{background:var(--card);border:1px solid var(--lilac-border-soft);padding:26px 26px 28px}
+.art .cat{font-family:var(--font-display);font-size:12px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:var(--brand)}
+.art h3{font-size:clamp(20px,1.8vw,24px);font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.art p{font-size:15.5px;line-height:1.55;color:var(--body)}
+.art:only-child{grid-column:1/-1;padding:40px clamp(24px,4vw,48px) 42px;border-color:var(--lilac-line);background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--lilac-wash) 100%)}
+.art:only-child h3{font-size:clamp(24px,2.8vw,38px);letter-spacing:-.03em;max-width:860px}
+.art:only-child p{font-size:clamp(16px,1.4vw,19px);max-width:760px}
+.more{text-align:center;margin-top:4vh;font-size:15px}
+.more a{color:var(--brand);text-decoration:none;font-family:var(--font-display);font-weight:600}
+.more a:after{content:" \2192"}
+.more a:hover{color:var(--brand-deep);text-decoration:underline}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto;padding:14vh 24px 0}
+.app,.cause{border-radius:28px;padding:44px clamp(24px,3.4vw,48px) 40px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.app{background:radial-gradient(120% 90% at 80% 0%,var(--plum) 0%,var(--night) 62%);color:#fff;box-shadow:var(--shadow-lift)}
+.app h2,.cause h2{font-size:clamp(28px,3vw,42px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.app h2 .gt{background:var(--gradient-brand-text-night);-webkit-background-clip:text;background-clip:text}
+.app p{font-size:clamp(16px,1.4vw,19px);line-height:1.5;color:var(--plum-text);max-width:440px}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:18px}
+.stores a{display:block;border-radius:8px;transition:transform .25s var(--ease-io)}
+.stores a:hover{transform:scale(1.04)}
+.stores img{height:46px;width:auto}
+.cause{background:var(--card);border:1px solid var(--lilac-border-soft);box-shadow:var(--shadow-card)}
+.cause p{font-size:clamp(16px,1.4vw,19px);line-height:1.5;color:var(--body)}
+.cause .btn{font-size:15px;padding:13px 24px;margin-top:6px;max-width:100%;white-space:normal;text-align:center;line-height:1.3}
+.cause .fine{font-size:13.5px;line-height:1.5;color:var(--soft);margin-top:auto;padding-top:8px}
+.workme{max-width:1040px;margin:18px auto 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:22px 40px;
+  background:var(--lilac);border:1px solid var(--lilac-pill-line);border-radius:28px;padding:40px clamp(20px,4vw,56px)}
+.workme h3{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.workme p{font-size:clamp(16px,1.4vw,19px);line-height:1.5;color:var(--body);margin-top:8px;max-width:520px;text-wrap:pretty}
+.wm-r{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px}
+.workme .addr{font-family:var(--font-display);font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--ink);margin:0;user-select:all}
+.workme .btn{font-size:15px;padding:13px 26px}
+@media (max-width:1000px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.tgrid,.agrid{grid-template-columns:minmax(0,1fr)}.tool{min-height:0;padding:26px 22px 24px}.app,.cause{padding:34px 22px 30px}
+  .workme{padding:30px 22px}.adds,.duo{padding-left:16px;padding-right:16px}.art:only-child{padding:28px 22px 30px}}
+@media (max-width:360px){.tool .dom{font-size:13px}.stores img{height:42px}}
+@media (prefers-reduced-motion:reduce){.tool,.art,.stores a{transition:none}}
+
+@media (max-width:720px){.photo.p1 img{object-position:50% 50%!important}.photo.p4 img{object-position:40% 45%!important}.photo.p6 img{object-position:50% 20%!important}.photo.p7 img{object-position:50% 30%!important}}
+
 /* reveal */
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
@@ -356,6 +423,8 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
   </div>
 </section>
 
+<figure class="photo p1"><img src="img/photos/p1-1600.webp" srcset="img/photos/p1-800.webp 800w, img/photos/p1-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Dr Duncan Houston with Bridie and Kiko" loading="lazy" decoding="async" style="object-position:50% 40%"></figure>
+
 <section class="glance">
   <h2 class="reveal">At a <span class="gt">glance</span></h2>
   <div class="ggrid">
@@ -377,6 +446,8 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
       <p class="reveal">Now I am building a family of animal companies. ASK A VET™, WOOPF™ and PURRZ™ are already up and running. More are coming soon for birds, horses, small pets, fish, reptiles and the vets who care for them all. Every one of them comes from the same place: caring about animals and the people who love them.</p>
   </div>
 </section>
+
+<figure class="photo p4"><img src="img/photos/p4-1600.webp" srcset="img/photos/p4-800.webp 800w, img/photos/p4-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Dr Duncan Houston with Jess the border collie" loading="lazy" decoding="async" style="object-position:40% 18%"></figure>
 
 <section id="work" class="stage tl" data-stage="tl">
   <div class="sticky">
@@ -420,7 +491,7 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
         <div class="tc" data-stop="9" data-slot="0" data-n="2"><span class="tcb">Veterinary work</span><span class="tcw">2019 to present</span><span class="tct">House-call vet across Sydney, through my own mobile service, ASK A VET™ Mobile Veterinary Services.</span></div>
         <div class="tc" data-stop="9" data-slot="1" data-n="2"><span class="tcb">Veterinary work</span><span class="tcw">2019 to 2020</span><span class="tct">Clinic and mobile vet at a mainly feline clinic, Sydney.</span></div>
         <div class="tc" data-stop="10" data-slot="0" data-n="2"><span class="tcb">Veterinary work</span><span class="tcw">2020 to present</span><span class="tct">General practice locum vet, Sydney.</span></div>
-        <div class="tc" data-stop="10" data-slot="1" data-n="2"><span class="tcb">Veterinary work</span><span class="tcw">2020</span><span class="tct">On-camera vet for a TV show, and vet for animal advertising shoots.</span></div>
+        <div class="tc" data-stop="10" data-slot="1" data-n="2"><span class="tcb">Veterinary work</span><span class="tcw">2020</span><span class="tct">On-camera vet for Pooches at Play on Channel 10, and vet for animal advertising shoots.</span></div>
         <div class="tc" data-stop="11" data-slot="0" data-n="1"><span class="tcb">Veterinary work</span><span class="tcw">2023 to present</span><span class="tct">Emergency and critical care veterinarian, Hong Kong.</span></div>
         <div class="tc" data-stop="12" data-slot="0" data-n="1"><span class="tcb">Business and startups</span><span class="tcw">Founder</span><span class="tct">ASK A VET™, WOOPF™ and PURRZ™, plus the companies coming soon below.</span></div>
     </div>
@@ -445,7 +516,7 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
 <section class="cv">
   <p class="cv-sub reveal">The short version of my CV.</p>
   <div class="cvgrid">
-      <div class="cvb reveal"><h3>Veterinary work</h3><ul><li><span class="when">2023 to present</span><span>Emergency and critical care veterinarian, Hong Kong.</span></li><li><span class="when">2018 to present</span><span>Emergency and critical care veterinarian, Sydney.</span></li><li><span class="when">2020 to present</span><span>General practice locum vet, Sydney.</span></li><li><span class="when">2019 to present</span><span>House-call vet across Sydney, through my own mobile service, ASK A VET™ Mobile Veterinary Services.</span></li><li><span class="when">2019 to 2020</span><span>Clinic and mobile vet at a mainly feline clinic, Sydney.</span></li><li><span class="when">2018 to 2019</span><span>Shelter vet on weekends, Sydney.</span></li><li><span class="when">2020</span><span>On-camera vet for a TV show, and vet for animal advertising shoots.</span></li></ul></div>
+      <div class="cvb reveal"><h3>Veterinary work</h3><ul><li><span class="when">2023 to present</span><span>Emergency and critical care veterinarian, Hong Kong.</span></li><li><span class="when">2018 to present</span><span>Emergency and critical care veterinarian, Sydney.</span></li><li><span class="when">2020 to present</span><span>General practice locum vet, Sydney.</span></li><li><span class="when">2019 to present</span><span>House-call vet across Sydney, through my own mobile service, ASK A VET™ Mobile Veterinary Services.</span></li><li><span class="when">2019 to 2020</span><span>Clinic and mobile vet at a mainly feline clinic, Sydney.</span></li><li><span class="when">2018 to 2019</span><span>Shelter vet on weekends, Sydney.</span></li><li><span class="when">2020</span><span>On-camera vet for Pooches at Play on Channel 10, and vet for animal advertising shoots.</span></li></ul></div>
       <div class="cvb reveal"><h3>Education</h3><ul><li><span class="when">2008 to 2017</span><span>Bachelor of Veterinary Science (BVSc), University of Sydney. I studied part-time alongside elite sport, in the university&#x27;s Elite Athlete Program (sports scholarship 2009 to 2013).</span></li><li><span class="when">Final year</span><span>Placements in zoo, exotics, emergency, specialist, nutrition, general and mixed practice, in Australia, New Zealand and the United States.</span></li></ul></div>
       <div class="cvb reveal"><h3>Pet food and nutrition</h3><ul><li><span class="when">2015 to present</span><span>Natural pet food companies: sales, importing and buying, product development and new formulas, nutrition talks and articles.</span></li><li><span class="when">Research</span><span>Nutrition studies with a natural pet food company, including research at a university research center in New Zealand.</span></li><li><span class="when">Teaching</span><span>Nutrition talks at pet industry events and to University of Sydney vet students.</span></li><li><span class="when">Sport</span><span>As a professional athlete I had to be on top of my own nutrition.</span></li></ul></div>
       <div class="cvb reveal"><h3>Animals outside the clinic</h3><ul><li><span class="when">From age 13</span><span>Scuba diver, later assistant instructor and Divemaster, guiding divers and looking after the local marine life at Clifton Gardens in Sydney (to 2008, and again 2014 to 2016).</span></li><li><span class="when">2015</span><span>Animal behavior internship with a Sydney dog trainer, including how nutrition affects behavior.</span></li><li><span class="when">Breeding</span><span>Breeder of fish and crustaceans.</span></li><li><span class="when">Wildlife</span><span>Volunteer on a NSW National Parks wildlife survey using camera traps.</span></li></ul></div>
@@ -453,6 +524,8 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
       <div class="cvb reveal"><h3>Sport</h3><ul><li><span class="when">2010 to 2014</span><span>Professional cyclist, including Belgian-based teams in 2014.</span></li><li><span class="when">2009 to 2010</span><span>Junior triathlete. Australian under-19 team at the triathlon world championships in 2009.</span></li><li><span class="when">University</span><span>Australian University Games gold and silver medals in cycling and triathlon.</span></li><li><span class="when">2015 to 2017</span><span>Trampoline dodgeball: Sydney, NSW and Australian champion, and team captain at the world tournament in Las Vegas.</span></li><li><span class="when">2004 to 2006</span><span>Youth sailing champion and youth sailing instructor.</span></li></ul></div>
   </div>
 </section>
+
+<figure class="photo tall p6"><img src="img/photos/p6-1600.webp" srcset="img/photos/p6-800.webp 469w, img/photos/p6-1600.webp 938w" sizes="(min-width: 721px) 520px, 100vw" width="938" height="1600" alt="Dr Duncan Houston in scrubs" loading="lazy" decoding="async" style="object-position:50% 20%"></figure>
 
 <section id="companies" class="stage brands" data-stage="brands">
   <div class="sticky">
@@ -502,6 +575,36 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
   <p class="fits-text reveal">My goal is one connected group of animal businesses, covering products, nutrition, health and tracking, with ASK A VET™ at the center.</p>
 </section>
 
+<figure class="photo tall p7"><img src="img/photos/p7-1600.webp" srcset="img/photos/p7-800.webp 484w, img/photos/p7-1600.webp 968w" sizes="(min-width: 721px) 520px, 100vw" width="968" height="1600" alt="Dr Duncan Houston in scrubs, holding Gary" loading="lazy" decoding="async" style="object-position:50% 30%"></figure>
+
+<section id="tools" class="adds">
+  <h2 class="sec-h reveal">My free <span class="gt">tools</span></h2>
+  <p class="lead reveal">Free calculators and checkers on askavet.com, for pet owners and for vets.</p>
+  <div class="tgrid">
+    <a class="tool reveal" href="https://askavet.com/pages/free-tools" target="_blank" rel="noopener"><h3>For pet owners</h3><span class="dom">askavet.com/pages/free-tools</span></a>
+    <a class="tool reveal" href="https://askavet.com/pages/vet-tools" target="_blank" rel="noopener"><h3>For vets and vet nurses</h3><span class="dom">askavet.com/pages/vet-tools</span></a>
+  </div>
+</section>
+<section id="articles" class="adds">
+  <h2 class="sec-h reveal">My <span class="gt">articles</span></h2>
+  <div class="agrid" id="arts" data-feed="/articles.json" data-use="path" data-key="/articles/dog-ate-chocolate/|My dog ate chocolate: how much is dangerous and what to do"><a class="art reveal" href="/articles/dog-ate-chocolate/"><span class="cat">Pet health and safety</span><h3>My dog ate chocolate: how much is dangerous and what to do</h3><p>Work out in 2 minutes whether your dog needs a vet tonight, using the chocolate type and your dog&#x27;s weight.</p></a></div>
+  <p class="more reveal"><a href="/">All my articles</a></p>
+</section>
+<section class="duo">
+  <div class="app reveal">
+    <h2>The ASK A VET™ <span class="gt">app</span></h2>
+    <p>Vet chat app on subscription, with GPS trackers, ID tags and free vet tools.</p>
+    <div class="stores"><a href="https://apps.apple.com/app/id6451296634" target="_blank" rel="noopener"><img src="img/badges/app-store.svg" width="121" height="41" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.askavet.owner" target="_blank" rel="noopener"><img src="img/badges/google-play.svg" width="120" height="41" alt="Get it on Google Play"></a></div>
+  </div>
+  <div class="cause reveal">
+    <p class="lbl gt">A cause I support</p>
+    <h2>Vets Beyond Borders</h2>
+    <p>I support Vets Beyond Borders, an Australian charity improving access to veterinary care and reducing animal suffering across the Asia-Pacific.</p>
+    <a class="btn primary" href="https://portal.vetsbeyondborders.org/donate" target="_blank" rel="noopener">Donate to Vets Beyond Borders</a>
+    <p class="fine">Vets Beyond Borders does not endorse me or my companies. This is simply my way of supporting their work.</p>
+  </div>
+</section>
+
 <section id="connect" class="connect">
   <div class="wrap">
     <h2 class="sec-h reveal">Connect with <span class="gt">me</span></h2>
@@ -512,6 +615,10 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
       <div class="cr reveal"><h4>PURRZ™</h4><div class="pills"><a class="pill" href="https://purrz.com" target="_blank" rel="noopener">purrz.com</a><a class="pill" href="https://www.instagram.com/purrzforcats/" target="_blank" rel="noopener">Instagram @purrzforcats</a><a class="pill" href="https://www.facebook.com/purrz" target="_blank" rel="noopener">Facebook</a><a class="pill" href="https://www.tiktok.com/@purrzforcats" target="_blank" rel="noopener">TikTok @purrzforcats</a><a class="pill" href="https://x.com/purrzforcats" target="_blank" rel="noopener">X @purrzforcats</a></div></div>
     <p class="note">The companies marked coming soon will be linked here as each one opens.</p>
   </div>
+  <aside class="workme reveal" aria-labelledby="workme-h">
+    <div><h3 id="workme-h">Work with me</h3><p>For interviews, talks and brand partnerships, email me.</p></div>
+    <div class="wm-r"><p class="addr">drduncan@askavet.com</p><a class="btn primary" href="mailto:drduncan@askavet.com">Email me</a></div>
+  </aside>
 </section>
 </main>
 <footer>
@@ -710,6 +817,34 @@ footer{background:var(--night);color:#fff;font-family:var(--font-display);paddin
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(layout); }
   layout();
   requestAnimationFrame(frame);
+})();
+</script>
+<script>
+/* My articles (DH7 item 2): the cards above are built from articles.json at build time, so the page works without
+   JavaScript; this refreshes them from the live feed so new articles appear by themselves. On any failure the cards stay. */
+(function(){
+  var box=document.getElementById('arts'); if(!box||!window.fetch) return;
+  var feed=box.getAttribute('data-feed'), usePath=box.getAttribute('data-use')==='path', blank=box.hasAttribute('data-blank');
+  var ok=/^(https:\/\/drduncanthevet\.com\/|\/(?!\/))/;
+  fetch(feed,{credentials:'omit'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+    var a=((d&&d.articles)||[]).filter(function(x){ return x && x.title && (x.url||x.path); });
+    a.sort(function(x,y){ return String(y.published||'').localeCompare(String(x.published||'')); });
+    a=a.slice(0,3); if(!a.length) return;
+    var key=a.map(function(x){ return (usePath?(x.path||x.url):(x.url||x.path))+'|'+x.title; }).join('\n');
+    if(key===box.getAttribute('data-key')) return;
+    var frag=document.createDocumentFragment(), n=0;
+    a.forEach(function(x){
+      var href=usePath?(x.path||x.url):(x.url||x.path); if(!ok.test(href)) return;
+      var el=document.createElement('a'); el.className='art'; el.href=href;
+      if(blank){ el.target='_blank'; el.rel='noopener'; }
+      [['span','cat',x.category],['h3','',x.title],['p','',x.subline]].forEach(function(p){
+        if(!p[2]) return; var c=document.createElement(p[0]); if(p[1]) c.className=p[1]; c.textContent=String(p[2]); el.appendChild(c); });
+      frag.appendChild(el); n++;
+    });
+    if(!n) return;
+    while(box.firstChild) box.removeChild(box.firstChild);
+    box.appendChild(frag); box.setAttribute('data-key',key);
+  }).catch(function(){});
 })();
 </script>
 </body>
